@@ -1,0 +1,3 @@
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\DebugGame\NavesUSFX2026\Definitions.NavesUSFX2026.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Source\NavesUSFX2026\Amigo.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Amigo.generated.h

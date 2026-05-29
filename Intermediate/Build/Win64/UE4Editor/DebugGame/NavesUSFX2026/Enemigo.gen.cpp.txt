@@ -1,0 +1,5 @@
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\DebugGame\NavesUSFX2026\Definitions.NavesUSFX2026.h
+D:\UnrealE\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+D:\UnrealE\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Source\NavesUSFX2026/Enemigo.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Enemigo.generated.h

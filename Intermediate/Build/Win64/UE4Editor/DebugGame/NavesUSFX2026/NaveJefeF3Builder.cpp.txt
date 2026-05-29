@@ -1,0 +1,7 @@
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\DebugGame\NavesUSFX2026\Definitions.NavesUSFX2026.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Source\NavesUSFX2026\NaveJefeF3Builder.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Source\NavesUSFX2026\INaveJefeBuilder.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Source\NavesUSFX2026\NaveJefe.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NaveJefe.generated.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\INaveJefeBuilder.generated.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NaveJefeF3Builder.generated.h

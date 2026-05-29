@@ -1,0 +1,7 @@
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\DebugGame\NavesUSFX2026\Definitions.NavesUSFX2026.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Source\NavesUSFX2026\NavesUSFX2026Projectile.h
+C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026Projectile.generated.h
+D:\UnrealE\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/ProjectileMovementComponent.h
+D:\UnrealE\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/MovementComponent.h
+D:\UnrealE\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\MovementComponent.generated.h
+D:\UnrealE\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ProjectileMovementComponent.generated.h

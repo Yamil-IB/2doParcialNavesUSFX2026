@@ -1,0 +1,13 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-NavesUSFX2026-2645-Win64-DebugGame.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\NavesUSFX2026Editor\DebugGame\Engine\SharedPCH.Engine.NonOptimized.ShadowErrors.h.obj"
+"C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\DebugGame\NavesUSFX2026\Module.NavesUSFX2026.cpp.obj"
+"C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\DebugGame\NavesUSFX2026\Module.NavesUSFX2026.gen.cpp.obj"
+"C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\DebugGame\NavesUSFX2026\Default.rc2.res"
+/OUT:"C:\Users\JHAMYL\Desktop\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\DebugGame\NavesUSFX2026\UE4Editor-NavesUSFX2026-2645-Win64-DebugGame.lib"
